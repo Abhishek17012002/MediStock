@@ -1,12 +1,20 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'core/theme/app_theme.dart';
-import 'core/router/app_router.dart';
-import 'core/providers/auth_provider.dart';
+import 'package:supabase_flutter/supabase_flutter.dart';
+import 'app/theme/app_theme.dart';
+import 'app/router/app_router.dart';
+import 'features/auth/controllers/auth_controller.dart';
+import 'core/constants/api_constants.dart';
 
-void main() {
+void main() async {
   WidgetsFlutterBinding.ensureInitialized();
+
+  // Initialize Supabase Client
+  await Supabase.initialize(
+    url: ApiConstants.supabaseUrl,
+    anonKey: ApiConstants.supabaseAnonKey,
+  );
 
   // Lock to portrait mode for medical store app
   SystemChrome.setPreferredOrientations([

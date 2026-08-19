@@ -5,13 +5,13 @@ class AppColors {
   AppColors._();
 
   // ─── Primary (Medical Blue) ───
-  static const Color primary = Color(0xFF1565C0);
+  static const Color primary = Color(0xFF1E88E5);
   static const Color primaryLight = Color(0xFF42A5F5);
-  static const Color primaryDark = Color(0xFF0D47A1);
+  static const Color primaryDark = Color(0xFF1565C0);
   static const Color primarySurface = Color(0xFFE3F2FD);
 
   // ─── Secondary (Health Green) ───
-  static const Color secondary = Color(0xFF2E7D32);
+  static const Color secondary = Color(0xFF43A047);
   static const Color secondaryLight = Color(0xFF66BB6A);
   static const Color secondaryDark = Color(0xFF1B5E20);
   static const Color secondarySurface = Color(0xFFE8F5E9);
